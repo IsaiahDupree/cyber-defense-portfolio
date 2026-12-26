@@ -1,0 +1,102 @@
+{
+  "completed_at": "2026-12-26T20:17:23.325482+00:00",
+  "evidence": {
+    "artifacts": [
+      {
+        "bytes": 1404,
+        "name": "events.jsonl",
+        "sha256": "ba6339c1c6e3336d24e2ad8686beaeff0acabf7c13785d789d425fc6dd368b43"
+      },
+      {
+        "bytes": 1083,
+        "name": "ground-truth.json",
+        "sha256": "14c69c9fb06c39b629ba6fc7a1a4b7b5f201e370909bd7a71545b941f3890fca"
+      },
+      {
+        "bytes": 394,
+        "name": "inventory.json",
+        "sha256": "0cc1d80c3fc34061dc4fb6d2c9eb891cd7788b8d29097c7b9e3ba65c42321893"
+      }
+    ],
+    "cases": [
+      {
+        "expected_status": 200,
+        "name": "before-alice-own",
+        "observed_status": 200,
+        "record_returned": "alice-lab-record",
+        "xml_tag_returned": null
+      },
+      {
+        "expected_status": 200,
+        "name": "before-bob-own",
+        "observed_status": 200,
+        "record_returned": "bob-lab-record",
+        "xml_tag_returned": null
+      },
+      {
+        "expected_status": 200,
+        "name": "before-bob-alice",
+        "observed_status": 200,
+        "record_returned": "alice-lab-record",
+        "xml_tag_returned": null
+      },
+      {
+        "expected_status": 200,
+        "name": "after-alice-own",
+        "observed_status": 200,
+        "record_returned": "alice-lab-record",
+        "xml_tag_returned": null
+      },
+      {
+        "expected_status": 200,
+        "name": "after-bob-own",
+        "observed_status": 200,
+        "record_returned": "bob-lab-record",
+        "xml_tag_returned": null
+      },
+      {
+        "expected_status": 403,
+        "name": "after-bob-alice",
+        "observed_status": 403,
+        "record_returned": null,
+        "xml_tag_returned": null
+      },
+      {
+        "expected_status": 200,
+        "name": "xml-before",
+        "observed_status": 200,
+        "record_returned": null,
+        "xml_tag_returned": "record"
+      },
+      {
+        "expected_status": 403,
+        "name": "xml-disabled",
+        "observed_status": 403,
+        "record_returned": null,
+        "xml_tag_returned": null
+      }
+    ],
+    "inventory": {
+      "advisory": "CVE-2022-40674",
+      "advisory_url": "https://www.cve.org/CVERecord?id=CVE-2022-40674",
+      "assessment": "version_match",
+      "component": "libexpat used by the test interpreter",
+      "python_version": "3.10.7",
+      "qualification": "version match only; backports and exploitability not established",
+      "reported_version": "expat_2.4.7",
+      "upstream_fixed_version": "2.4.9"
+    },
+    "job_type": "security.portfolio_labs_v1",
+    "listener_closed": true,
+    "scope": "single host, loopback only, synthetic records",
+    "total_events": 8
+  },
+  "ok": true,
+  "probe": "security-portfolio-labs",
+  "qualification_receipt_sha256": "b3e8f6a0447131791c75e5ef8c50d8c188c6cc76f9f2ff2ad78c9ac14853cb98",
+  "run_id": "60ba7c1bfe4b4e1da07c3ec9d6c858e6",
+  "schema_version": 1,
+  "source_commit": "9cdce6ddc3a83a76e11ef816d62e069d09c55337",
+  "source_file_sha256": "5eae7faa530eff1af1f10f1ededf81185b8c49f42b0e9ae85cd62a4b294160d8",
+  "started_at": "2026-12-26T20:17:22.958960+00:00"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "actor": "alice",
+    "expected": 200,
+    "mode": "before",
+    "name": "before-alice-own",
+    "record": "alice"
+  },
+  {
+    "actor": "bob",
+    "expected": 200,
+    "mode": "before",
+    "name": "before-bob-own",
+    "record": "bob"
+  },
+  {
+    "actor": "bob",
+    "expected": 200,
+    "mode": "before",
+    "name": "before-bob-alice",
+    "record": "alice"
+  },
+  {
+    "actor": "alice",
+    "expected": 200,
+    "mode": "after",
+    "name": "after-alice-own",
+    "record": "alice"
+  },
+  {
+    "actor": "bob",
+    "expected": 200,
+    "mode": "after",
+    "name": "after-bob-own",
+    "record": "bob"
+  },
+  {
+    "actor": "bob",
+    "expected": 403,
+    "mode": "after",
+    "name": "after-bob-alice",
+    "record": "alice"
+  },
+  {
+    "actor": "test-client",
+    "expected": 200,
+    "mode": "xml-before",
+    "name": "xml-before",
+    "record": "lab-input"
+  },
+  {
+    "actor": "test-client",
+    "expected": 403,
+    "mode": "xml-disabled",
+    "name": "xml-disabled",
+    "record": "lab-input"
+  }
+]

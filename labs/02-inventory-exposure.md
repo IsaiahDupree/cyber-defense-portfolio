@@ -1,6 +1,6 @@
 # Exercise 2: software inventory and exposure
 
-**Status: designed; not executed.**
+**Status:** A scoped version and mitigation exercise ran on Cypress; see [actual results](../reports/2026-12-26-cypress-portfolio-labs.md). The full multi-system assessment and patching workflow below remain planned.
 
 ## Objective
 

@@ -4,7 +4,7 @@ I made this for Erik after our conversation about cybersecurity and interview st
 
 Research and reproducible exercise plans for a defensive-security interview portfolio. The intended progression is to build a small isolated company network, generate controlled activity, investigate what the defender can observe, remediate a gap, and retest.
 
-**Status: one authentication-detection lab has run on Cypress.** See [the actual results and evidence](reports/2026-12-26-cypress-authentication-lab.md). The inventory and web application exercises remain plans; the completed lab uses a small purpose-built test service, not Wazuh or a production network.
+**Status: authentication, inventory, and access-control exercises have run on Cypress.** See the [authentication results](reports/2026-12-26-cypress-authentication-lab.md) and [inventory and access-control results](reports/2026-12-26-cypress-portfolio-labs.md). These are small purpose-built test services, not Wazuh, Juice Shop, or a production network.
 
 ## Start here
 
@@ -13,6 +13,7 @@ Research and reproducible exercise plans for a defensive-security interview port
 - [Exercise 2: software inventory and exposure](labs/02-inventory-exposure.md)
 - [Exercise 3: web application investigation](labs/03-web-application.md)
 - [Cypress authentication lab: actual results](reports/2026-12-26-cypress-authentication-lab.md)
+- [Cypress inventory and access-control labs: actual results](reports/2026-12-26-cypress-portfolio-labs.md)
 - [Earlier host-route checks](reports/2026-12-26-execution-status.md)
 - [Interview story and evidence template](labs/interview-template.md)
 

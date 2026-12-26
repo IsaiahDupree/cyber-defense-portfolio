@@ -1,0 +1,8 @@
+{"access_check": false, "action": "read", "actor": "alice", "at": "2026-12-26T20:17:23.199480+00:00", "resource": "alice", "sequence": 1, "status": 200, "xml_enabled": true}
+{"access_check": false, "action": "read", "actor": "bob", "at": "2026-12-26T20:17:23.201481+00:00", "resource": "bob", "sequence": 2, "status": 200, "xml_enabled": true}
+{"access_check": false, "action": "read", "actor": "bob", "at": "2026-12-26T20:17:23.215476+00:00", "resource": "alice", "sequence": 3, "status": 200, "xml_enabled": true}
+{"access_check": true, "action": "read", "actor": "alice", "at": "2026-12-26T20:17:23.217482+00:00", "resource": "alice", "sequence": 4, "status": 200, "xml_enabled": true}
+{"access_check": true, "action": "read", "actor": "bob", "at": "2026-12-26T20:17:23.230482+00:00", "resource": "bob", "sequence": 5, "status": 200, "xml_enabled": true}
+{"access_check": true, "action": "read", "actor": "bob", "at": "2026-12-26T20:17:23.232479+00:00", "resource": "alice", "sequence": 6, "status": 403, "xml_enabled": true}
+{"access_check": false, "action": "xml", "actor": "test-client", "at": "2026-12-26T20:17:23.234480+00:00", "resource": "lab-input", "sequence": 7, "status": 200, "xml_enabled": true}
+{"access_check": false, "action": "xml", "actor": "test-client", "at": "2026-12-26T20:17:23.236482+00:00", "resource": "lab-input", "sequence": 8, "status": 403, "xml_enabled": false}

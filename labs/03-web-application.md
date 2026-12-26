@@ -1,6 +1,6 @@
 # Exercise 3: web application investigation
 
-**Status: designed; not executed.**
+**Status:** A toy object-authorization exercise ran on Cypress; see [actual results](../reports/2026-12-26-cypress-portfolio-labs.md). The separate Juice Shop deployment and full application assessment below remain planned.
 
 ## Objective
 

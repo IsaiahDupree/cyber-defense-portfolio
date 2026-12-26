@@ -1,0 +1,10 @@
+{
+  "advisory": "CVE-2022-40674",
+  "advisory_url": "https://www.cve.org/CVERecord?id=CVE-2022-40674",
+  "assessment": "version_match",
+  "component": "libexpat used by the test interpreter",
+  "python_version": "3.10.7",
+  "qualification": "version match only; backports and exploitability not established",
+  "reported_version": "expat_2.4.7",
+  "upstream_fixed_version": "2.4.9"
+}
