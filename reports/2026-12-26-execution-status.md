@@ -1,5 +1,14 @@
 # Execution status — 2026-12-26
 
+## Follow-up check at approximately 19:46 UTC
+
+- Orion's control-plane capabilities request still returned `orion_route_unavailable_or_invalid_response`; SSH reported the host down.
+- Cypress authenticated as the expected account and host. Windows reported approximately 4.6 GiB free physical memory and 46.6 GiB free on C: at the time of the check. Those are transient observations, not an admission decision.
+- Python and Docker command paths were present, and WSL reported version 2. This does not establish that Docker is running, that an isolated lab exists, or that the security workload is qualified.
+- The current Cypress parity release pointer identifies source revision `1fc39ac7f29088c6557df16aa906f6d309eb5e8a`. A read-only search of its deployed worker source did not identify a cybersecurity job registration; the documented standby does not allow general job submission. A separately registered and qualified job and its approved project inputs remain necessary.
+
+No exercise was dispatched during this recheck, so there are still no simulation results. The next execution attempt needs a live qualified route, resource admission for the chosen lab, and verified isolation and rollback.
+
 ## Result
 
 Research and three exercise plans are available. **No defensive simulation, telemetry replay, Wazuh deployment, detection measurement, or retest was performed.** No lab success, compromise, or incident is claimed.
