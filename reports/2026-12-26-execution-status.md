@@ -1,5 +1,11 @@
 # Execution status — 2026-12-26
 
+## Cypress standby verification at 19:49 UTC
+
+The documented authenticated Cypress parity client successfully verified the active release on the expected host. The standby reported only `modeling.capabilities`, `monitor.snapshot`, and `workers.capabilities`, and explicitly confirmed `worker_submit_denied: true`. Its temporary listener was closed after verification. The live snapshot reported 4,921,077,760 bytes of available memory and 50,374,533,120 bytes free on the state volume.
+
+This verifies the standby and hardware snapshot; it does not register or qualify a cybersecurity exercise. No simulation was submitted or run. A purpose-built, bounded security job must be implemented, registered, and qualified with its inputs and isolation before producing actual lab results.
+
 ## Follow-up check at approximately 19:46 UTC
 
 - Orion's control-plane capabilities request still returned `orion_route_unavailable_or_invalid_response`; SSH reported the host down.
