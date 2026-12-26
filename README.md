@@ -1,5 +1,7 @@
 # Cyber Defense Portfolio Lab
 
+I made this for Erik after our conversation about cybersecurity and interview storytelling. It's my interpretation of what cybersecurity work could look like: identifying a problem, working through obstacles, testing defenses, and explaining the results. I hope it gives him a starting point for his own ideas and portfolio. — Isaiah Dupree
+
 Research and reproducible exercise plans for a defensive-security interview portfolio. The intended progression is to build a small isolated company network, generate controlled activity, investigate what the defender can observe, remediate a gap, and retest.
 
 **Status: research and exercise design only. No security simulation has been executed and no detection, remediation, or security outcome is claimed.** The host-route checks and exact blockers are in [the execution report](reports/2026-12-26-execution-status.md).
