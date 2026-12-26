@@ -4,7 +4,7 @@ I made this for Erik after our conversation about cybersecurity and interview st
 
 Research and reproducible exercise plans for a defensive-security interview portfolio. The intended progression is to build a small isolated company network, generate controlled activity, investigate what the defender can observe, remediate a gap, and retest.
 
-**Status: research and exercise design only. No security simulation has been executed and no detection, remediation, or security outcome is claimed.** The host-route checks and exact blockers are in [the execution report](reports/2026-12-26-execution-status.md).
+**Status: one authentication-detection lab has run on Cypress.** See [the actual results and evidence](reports/2026-12-26-cypress-authentication-lab.md). The inventory and web application exercises remain plans; the completed lab uses a small purpose-built test service, not Wazuh or a production network.
 
 ## Start here
 
@@ -12,6 +12,8 @@ Research and reproducible exercise plans for a defensive-security interview port
 - [Exercise 1: suspicious authentication detection](labs/01-authentication-detection.md)
 - [Exercise 2: software inventory and exposure](labs/02-inventory-exposure.md)
 - [Exercise 3: web application investigation](labs/03-web-application.md)
+- [Cypress authentication lab: actual results](reports/2026-12-26-cypress-authentication-lab.md)
+- [Earlier host-route checks](reports/2026-12-26-execution-status.md)
 - [Interview story and evidence template](labs/interview-template.md)
 
 ## Intended architecture

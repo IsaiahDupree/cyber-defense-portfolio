@@ -1,5 +1,7 @@
 # Execution status — 2026-12-26
 
+**Historical status:** The checks below preceded the later Cypress security-job registration and run. See [actual authentication lab results](2026-12-26-cypress-authentication-lab.md) for the current outcome.
+
 ## Cypress standby verification at 19:49 UTC
 
 The documented authenticated Cypress parity client successfully verified the active release on the expected host. The standby reported only `modeling.capabilities`, `monitor.snapshot`, and `workers.capabilities`, and explicitly confirmed `worker_submit_denied: true`. Its temporary listener was closed after verification. The live snapshot reported 4,921,077,760 bytes of available memory and 50,374,533,120 bytes free on the state volume.

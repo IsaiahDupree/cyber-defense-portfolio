@@ -1,6 +1,6 @@
 # Exercise 1: suspicious authentication detection
 
-**Status: designed; not executed.**
+**Status:** A bounded single-host version was executed on Cypress; see [actual results and limitations](../reports/2026-12-26-cypress-authentication-lab.md). The separate monitored-server and security-platform setup described below has not been executed.
 
 ## Objective and story
 

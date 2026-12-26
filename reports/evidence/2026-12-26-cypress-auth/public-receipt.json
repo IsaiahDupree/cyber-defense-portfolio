@@ -1,0 +1,118 @@
+{
+  "completed_at": "2026-12-26T20:04:28.228128+00:00",
+  "evidence": {
+    "artifacts": [
+      {
+        "bytes": 2846,
+        "name": "auth-events.jsonl",
+        "sha256": "2dd2353d8b92485247448de7b66cb726b164287e735cb41790ea47dee22e54cd"
+      },
+      {
+        "bytes": 529,
+        "name": "ground-truth.json",
+        "sha256": "dba5234007cec5601d5b45bb458f9884c31fa5ec6d23e23190a62aefab262c23"
+      }
+    ],
+    "cases": [
+      {
+        "alerts": [
+          {
+            "at": "2026-12-26T20:04:27.932128+00:00",
+            "failures_in_window": 3,
+            "sequence": 3,
+            "threshold": 3,
+            "username": "lab-user"
+          }
+        ],
+        "event_first": 1,
+        "event_last": 4,
+        "http_statuses": [
+          401,
+          401,
+          401,
+          200
+        ],
+        "kind": "benign",
+        "name": "baseline-benign",
+        "threshold": 3
+      },
+      {
+        "alerts": [
+          {
+            "at": "2026-12-26T20:04:27.998130+00:00",
+            "failures_in_window": 3,
+            "sequence": 7,
+            "threshold": 3,
+            "username": "lab-user"
+          }
+        ],
+        "event_first": 5,
+        "event_last": 10,
+        "http_statuses": [
+          401,
+          401,
+          401,
+          401,
+          401,
+          401
+        ],
+        "kind": "suspicious",
+        "name": "baseline-suspicious",
+        "threshold": 3
+      },
+      {
+        "alerts": [],
+        "event_first": 11,
+        "event_last": 14,
+        "http_statuses": [
+          401,
+          401,
+          401,
+          200
+        ],
+        "kind": "benign",
+        "name": "tuned-benign",
+        "threshold": 5
+      },
+      {
+        "alerts": [
+          {
+            "at": "2026-12-26T20:04:28.141127+00:00",
+            "failures_in_window": 5,
+            "sequence": 19,
+            "threshold": 5,
+            "username": "lab-user"
+          }
+        ],
+        "event_first": 15,
+        "event_last": 20,
+        "http_statuses": [
+          401,
+          401,
+          401,
+          401,
+          401,
+          401
+        ],
+        "kind": "suspicious",
+        "name": "tuned-suspicious",
+        "threshold": 5
+      }
+    ],
+    "collector": "test application JSONL log",
+    "detector": "offline fixed sliding-window analysis",
+    "job_type": "security.auth_detection_lab_v1",
+    "listener_closed": true,
+    "scope": "single host, loopback only; synthetic accounts",
+    "total_events": 20,
+    "window_seconds": 60
+  },
+  "ok": true,
+  "probe": "security-auth-lab",
+  "qualification_receipt_sha256": "e4e142ad1af2b4d9a363b80ffbf61f86d955cfc10d4e9c4b76a944f714299b75",
+  "run_id": "145a2c04fc1f4c3fbab1a36d71d59d46",
+  "schema_version": 1,
+  "source_commit": "92f6615808bc0eaf04c1af2f5111e621812f40ca",
+  "source_file_sha256": "1e0b23ea5808c83f320af7befd231679412227db6942127ab20c9abe11ba2b18",
+  "started_at": "2026-12-26T20:04:27.740128+00:00"
+}

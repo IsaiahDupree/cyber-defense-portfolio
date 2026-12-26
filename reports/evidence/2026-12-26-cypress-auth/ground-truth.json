@@ -1,0 +1,30 @@
+[
+  {
+    "name": "baseline-benign",
+    "kind": "benign",
+    "threshold": 3,
+    "failures": 3,
+    "success": true
+  },
+  {
+    "name": "baseline-suspicious",
+    "kind": "suspicious",
+    "threshold": 3,
+    "failures": 6,
+    "success": false
+  },
+  {
+    "name": "tuned-benign",
+    "kind": "benign",
+    "threshold": 5,
+    "failures": 3,
+    "success": true
+  },
+  {
+    "name": "tuned-suspicious",
+    "kind": "suspicious",
+    "threshold": 5,
+    "failures": 6,
+    "success": false
+  }
+]
